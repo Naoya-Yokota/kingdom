@@ -1,0 +1,18 @@
+# Kingdom Autonomy Configuration Template
+# Copy to autonomy.yaml and customize for your project.
+#
+# Modes:
+#   FULL    - Commander makes all technical decisions autonomously
+#   DECREE  - Key decisions require King's approval
+#   PENDING - Start with FULL, escalate when needed
+
+mode: "FULL"
+last_updated: ""
+phase: ""
+notes: |
+  - Project-specific notes here
+
+standing_orders:
+  self_review: |
+    各フェーズ完了時、成果物を100点満点で自己採点し、
+    不足点をTodoリストとして洗い出してから次フェーズに進むこと。

@@ -1,0 +1,50 @@
+# ===================================
+# Kingdom Framework .gitignore
+# ===================================
+# Framework only. All project content is excluded.
+
+# --- Project directories (each has its own git repo) ---
+apologize_ai/
+ApologizeAI/
+gate-puzzle/
+gate-puzzle-flutter/
+gate_puzzle_flutter_scaffold/
+
+# --- Project-specific kingdom data ---
+.kingdom/decrees/
+.kingdom/orders/
+.kingdom/reports/
+.kingdom/reviews/
+.kingdom/knowledge/
+.kingdom/questions/
+
+# --- Project-specific config (template is tracked separately) ---
+.kingdom/config/autonomy.yaml
+
+# --- Project-specific docs ---
+.kingdom/design-system.md
+.kingdom/iron_rules_clarification.md
+.kingdom/need_assets.md
+.kingdom/tmux_targets.md
+
+# --- Claude Code local settings ---
+.claude/
+
+# --- OS / Editor ---
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# --- Temp files ---
+nul
+*.zip
+*.jpg
+*.png
+*.mp3
+
+# --- Old project scaffolding ---
+src/
+tests/
